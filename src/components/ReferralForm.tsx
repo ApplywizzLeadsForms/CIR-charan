@@ -39,7 +39,7 @@ const countries = [
 ];
 
 
-export default function InstagramReferralForm({ reelSource = "CIR-chiru" }: { reelSource: string }) {
+export default function InstagramReferralForm({ reelSource = "CIR-charan" }: { reelSource: string }) {
   const { toast } = useToast();
 
 
